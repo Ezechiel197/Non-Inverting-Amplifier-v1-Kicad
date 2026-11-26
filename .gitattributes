@@ -1,0 +1,4 @@
+*.kicad_pcb linguist-language=KiCad linguist-detectable
+*.kicad_sch linguist-language=KiCad linguist-detectable
+*.kicad_pro linguist-detectable
+*.kicad_prl linguist-detectable
